@@ -79,15 +79,12 @@ could⏝have
 
 输入：
 
-```text
 I am going out to pick up the black cat.
-```
 
 输出：
 
-```text
 I⏜am **go**ing⏜**out** / to pick⏜**up** the **black**⏝**cat**.
-```
+
 
 ## 输出要求
 
@@ -113,35 +110,10 @@ I⏜am **go**ing⏜**out** / to pick⏜**up** the **black**⏝**cat**.
 ```text
 annotate-english-speech-groups/
 ├── SKILL.md
-├── agents/
-│   └── openai.yaml
 ├── references/
 │   └── annotation-rules.md
-├── .gitignore
 └── README.md
 ```
-
-## 安装方式
-
-将本仓库下载或克隆到 Codex 的 skills 目录中：
-
-```text
-~/.codex/skills/annotate-english-speech-groups
-```
-
-安装后，重启 Codex 或重新加载 skills。
-
-## 使用方式
-
-可以这样显式调用：
-
-```text
-Use $annotate-english-speech-groups to annotate this English passage:
-
-<在这里粘贴英文文本>
-```
-
-如果用户没有指定口音，该 Skill 默认按照通用美式英语进行判断。
 
 ## 规则文件
 
@@ -158,3 +130,5 @@ references/annotation-rules.md
 - `⏜` 连读标注原则
 - `⏝` 音变标注原则
 - 最终输出检查要求
+
+如果用户没有指定口音，该 Skill 默认按照通用美式英语进行判断。
